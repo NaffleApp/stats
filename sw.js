@@ -1,4 +1,4 @@
-const CACHE = 'naffle-v4.31';
+const CACHE = 'naffle-v4.32';
 
 const PRE_CACHE = [
   './',
@@ -20,7 +20,8 @@ const CDN_HOSTS = [
 self.addEventListener('install', e => {
   e.waitUntil(
     caches.open(CACHE)
-      .then(c => c.addAll(PRE_CACHE))
+      // cache: 'reload' skips the browser's HTTP cache (GitHub Pages sends max-age=600), so a new version never precaches old files
+      .then(c => c.addAll(PRE_CACHE.map(url => new Request(url, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });
