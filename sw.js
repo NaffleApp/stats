@@ -1,4 +1,4 @@
-const CACHE = 'naffle-v4.24';
+const CACHE = 'naffle-v4.26';
 
 const PRE_CACHE = [
   './',
@@ -6,6 +6,7 @@ const PRE_CACHE = [
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
+  './sample-game.json',
 ];
 
 const CDN_CACHE = 'naffle-cdn-v1';
