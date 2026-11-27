@@ -1,4 +1,4 @@
-const CACHE = 'naffle-v4.30';
+const CACHE = 'naffle-v4.31';
 
 const PRE_CACHE = [
   './',
