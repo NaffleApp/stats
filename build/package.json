@@ -1,0 +1,12 @@
+{
+  "name": "naffle-stats-build",
+  "private": true,
+  "description": "Compiles src/index.html into the ready-to-run index.html (no in-browser Babel or Tailwind)",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": {
+    "@babel/core": "7.26.0",
+    "@babel/preset-react": "7.26.3",
+    "tailwindcss": "3.4.1",
+    "terser": "5.37.0"
+  }
+}
