@@ -3183,7 +3183,7 @@ const BasketballStatsApp = () => {
                       {rows.map(r => (
                         <tr key={r.num} className={`border-t ${theme.border}`}>
                           <td className="py-1.5 text-lg font-bold whitespace-nowrap">{r.num === '?' ? <span className={`text-sm font-normal ${theme.textMuted}`}>No #</span> : `#${r.num}`}</td>
-                          <td className="py-1.5 text-center"><span className={`inline-block min-w-[2.5rem] px-2 py-0.5 rounded-lg text-2xl font-black ${pill(r.total)}`}>{r.total}</span></td>
+                          <td className="py-1.5 text-center"><span className={`inline-block min-w-[2.5rem] px-2 py-0.5 rounded-lg text-2xl font-black ${r.num === '?' ? (darkMode ? 'bg-gray-700 text-gray-300' : 'bg-gray-200 text-gray-600') : pill(r.total)}`}>{r.total}</span></td>
                           {pers.map(p => <td key={p} className={`py-1.5 px-1 text-center text-xs ${theme.textMuted}`}>{r.byPeriod[p] || ''}</td>)}
                         </tr>
                       ))}
